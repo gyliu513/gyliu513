@@ -1,5 +1,5 @@
 <a href="https://github.com/gyliu513/gyliu513/blob/master/README.md">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=gyliu513&show_icons=true&count_private=true" />
+  <img align="left" src="https://github-readme-stats-one-bice.vercel.app/api?username=gyliu513&show_icons=true&theme=transparent" />
 </a>
 
 <!--
